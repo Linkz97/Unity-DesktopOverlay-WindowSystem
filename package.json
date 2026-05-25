@@ -18,12 +18,5 @@
     "desktop"
   ],
   "category": "Utilities",
-  "dependencies": {},
-  "samples": [
-    {
-      "displayName": "Basic Usage",
-      "description": "A minimal scene showing how to wire WindowController into your project.",
-      "path": "Samples~/BasicUsage"
-    }
-  ]
+  "dependencies": {}
 }
